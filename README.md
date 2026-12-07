@@ -3,7 +3,7 @@
 
 ## Overview
 
-career-copilot is a set of 17 [Claude Code](https://claude.com/claude-code) skills that guide a job search from start to finish: a master profile, the CV, LinkedIn, GitHub and portfolio reviews, the search itself, applying on LinkedIn, tracking applications, cover letters, outreach, interviews and offers. Each skill tells the model how to do one job, and every claim it writes must trace back to a source the user gave it. The skills share references and pass results to each other, so they install together as one plugin.
+career-copilot is a set of [Claude Code](https://claude.com/claude-code) skills that guide a job search from start to finish: a master profile, the CV, LinkedIn, GitHub and portfolio reviews, the search itself, applying on LinkedIn, tracking applications, cover letters, outreach, interviews and offers. Each skill tells the model how to do one job, and every claim it writes must trace back to a source the user gave it. The skills share references and pass results to each other, so they install together as one plugin.
 
 New here? Say *"help me get a job"* (or your goal) and [`career-onboarding`](skills/career-onboarding/) works out which skills to run, in what order.
 
@@ -38,7 +38,7 @@ New here? Say *"help me get a job"* (or your goal) and [`career-onboarding`](ski
 
 ## Project Journey
 
-I built career-copilot in July 2026 as an open-source personal project: AI tools can help with every step of a job search, but they also make up claims a candidate cannot back up, so every skill here works only from the user's own sources. It started with ten skills on 12 July 2026, grew to sixteen the next day and to seventeen with `linkedin-applier`, and is packaged as a Claude Code plugin that is also its own marketplace.
+I built career-copilot in July 2026 as an open-source personal project: AI tools can help with every step of a job search, but they also make up claims a candidate cannot back up, so every skill here works only from the user's own sources. It started on 12 July 2026 and is packaged as a Claude Code plugin that is also its own marketplace.
 
 - **Role:** Author and maintainer
 - **Team:** Solo
@@ -47,7 +47,7 @@ I built career-copilot in July 2026 as an open-source personal project: AI tools
 
 ## Project Status
 
-**Maintained.** All 17 skills pass the validator in CI and install as one plugin; new skill ideas are listed in [Notes.md](Notes.md).
+**Maintained.** Every skill passes the validator in CI and install as one plugin; new skill ideas are listed in [Notes.md](Notes.md).
 
 ## Technologies
 
